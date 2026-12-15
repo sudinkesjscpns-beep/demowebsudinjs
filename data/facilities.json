@@ -39,10 +39,10 @@
       "name": "Puskesmas Kecamatan Pesanggrahan",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_pesanggrahan",
-      "address": "Jl. Cenek I No. 1, Pesanggrahan, Kec. Pesanggrahan, Kota Jakarta Selatan",
+      "address": "Jl. Palem VIII No.1, RT.1/RW.8, Petukangan Utara, Kec. Pesanggrahan, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12260",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Pesanggrahan+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/oMEyRj9TLp2VTm3LA",
       "services": [
         "Poli Umum",
         "Poli Gigi",
