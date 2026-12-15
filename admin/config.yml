@@ -62,7 +62,7 @@ collections:
       - { label: "Tanggal Publikasi", name: "published_at", widget: "datetime", required: true }
 
   - name: "site_settings"
-    label: "Direktori Fasyankes & Pengumuman"
+    label: "Direktori Fasyankes, Profil & Pengumuman"
     files:
       - name: "facilities_directory"
         label: "Direktori Puskesmas & RSUD"
@@ -76,6 +76,13 @@ collections:
             fields:
               - { label: "ID Fasilitas", name: "facility_id", widget: "uuid", required: true }
               - { label: "Nama Puskesmas / RSUD", name: "name", widget: "string", required: true }
+              - label: "Foto Gedung Puskesmas / RSUD"
+                name: "building_image"
+                widget: "object"
+                required: false
+                fields:
+                  - { label: "Unggah Foto Gedung", name: "url", widget: "image", required: false }
+                  - { label: "Deskripsi Foto Gedung (Aksesibilitas)", name: "alt", widget: "string", required: false }
               - label: "Jenis Fasilitas"
                 name: "facility_type_id"
                 widget: "select"
@@ -107,6 +114,64 @@ collections:
                 name: "services"
                 widget: "list"
                 field: { label: "Nama Layanan", name: "service", widget: "string" }
+
+      - name: "agency_profile"
+        label: "Profil Instansi (Visi, Misi, Struktur & Maklumat)"
+        file: "data/profile.json"
+        format: "json"
+        fields:
+          - { label: "Judul Utama Halaman", name: "page_title", widget: "string", required: true }
+          - { label: "Pengantar Halaman", name: "page_lead", widget: "text", required: true }
+          - label: "Kedudukan & Peran Strategis"
+            name: "kedudukan"
+            widget: "object"
+            fields:
+              - { label: "Judul Bagian", name: "heading", widget: "string", required: true }
+              - label: "Paragraf Penjelasan"
+                name: "paragraphs"
+                widget: "list"
+                field: { label: "Paragraf", name: "paragraph", widget: "text" }
+          - label: "Visi Pelayanan Kesehatan"
+            name: "visi"
+            widget: "object"
+            fields:
+              - { label: "Label Lencana", name: "badge", widget: "string", default: "Arah Kebijakan" }
+              - { label: "Judul Visi", name: "heading", widget: "string", required: true }
+              - { label: "Isi Visi", name: "description", widget: "text", required: true }
+          - label: "Misi Utama"
+            name: "misi"
+            widget: "object"
+            fields:
+              - { label: "Label Lencana", name: "badge", widget: "string", default: "Komitmen Kerja" }
+              - { label: "Judul Misi", name: "heading", widget: "string", required: true }
+              - label: "Daftar Poin Misi"
+                name: "items"
+                widget: "list"
+                field: { label: "Poin Misi", name: "item", widget: "text" }
+          - label: "Struktur Organisasi & Tugas Pokok Fungsi"
+            name: "struktur"
+            widget: "object"
+            fields:
+              - { label: "Judul Struktur", name: "heading", widget: "string", required: true }
+              - { label: "Subjudul Struktur", name: "subtitle", widget: "text", required: true }
+              - label: "Daftar Seksi / Unit Kerja"
+                name: "units"
+                widget: "list"
+                summary: "{{fields.name}} ({{fields.badge}})"
+                fields:
+                  - { label: "Kategori / Lencana", name: "badge", widget: "string", required: true }
+                  - { label: "Nama Seksi / Subbagian", name: "name", widget: "string", required: true }
+                  - { label: "Tugas Pokok & Fungsi", name: "description", widget: "text", required: true }
+                  - { label: "Teks Tombol Tautan (Opsional)", name: "cta_label", widget: "string", required: false }
+                  - { label: "URL Tautan (Opsional)", name: "cta_url", widget: "string", required: false }
+          - label: "Maklumat Pelayanan Publik"
+            name: "maklumat"
+            widget: "object"
+            fields:
+              - { label: "Judul Maklumat", name: "heading", widget: "string", required: true }
+              - { label: "Isi Teks Maklumat", name: "quote", widget: "text", required: true }
+              - { label: "Teks Tombol Aksi", name: "cta_label", widget: "string", default: "Sampaikan Masukan atau Pengaduan" }
+              - { label: "Tautan Tujuan", name: "cta_url", widget: "string", default: "kontak.html" }
 
       - name: "health_announcement"
         label: "Banner Info Kewaspadaan Kesehatan"

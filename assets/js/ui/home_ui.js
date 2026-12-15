@@ -197,10 +197,10 @@ export const HomeUI = {
 
     const profileUrl = SanitizerService.sanitizeUrl(
       feedData && feedData.profile_url,
-      "https://www.instagram.com/sudinkes.jaksel/"
+      "https://www.instagram.com/sudinkes_jaksel/"
     );
     const username = SanitizerService.escapeHtml(
-      (feedData && feedData.account_username) || "sudinkes.jaksel"
+      (feedData && feedData.account_username) || "sudinkes_jaksel"
     );
 
     if (!feedData || !Array.isArray(feedData.posts) || feedData.posts.length === 0) {
@@ -277,11 +277,11 @@ export const HomeUI = {
         <p>Pratinjau unggahan tidak dapat dimuat saat ini. Anda tetap dapat mengikuti edukasi kesehatan harian melalui profil resmi kami.</p>
         <a
           class="btn btn-primary"
-          href="https://www.instagram.com/sudinkes.jaksel/"
+          href="https://www.instagram.com/sudinkes_jaksel/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Buka @sudinkes.jaksel di Instagram
+          Buka @sudinkes_jaksel di Instagram
         </a>
       </div>
     `;

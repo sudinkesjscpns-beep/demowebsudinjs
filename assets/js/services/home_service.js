@@ -44,8 +44,8 @@ export const HomeService = {
     const posts = Array.isArray(payload.posts) ? payload.posts : [];
 
     return {
-      account_username: payload.account_username || "sudinkes.jaksel",
-      profile_url: payload.profile_url || "https://www.instagram.com/sudinkes.jaksel/",
+      account_username: payload.account_username || "sudinkes_jaksel",
+      profile_url: payload.profile_url || "https://www.instagram.com/sudinkes_jaksel/",
       last_synced_at: payload.last_synced_at || null,
       posts: posts.slice(0, limit)
     };

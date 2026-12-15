@@ -5,170 +5,210 @@
       "name": "Puskesmas Kecamatan Kebayoran Baru",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_kebayoran_baru",
-      "address": "Jl. Iskandarsyah Raya No.105 5, RT.5/RW.5, Melawai, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12160",
+      "address": "Jl. Iskandarsyah Raya No. 105, Melawai, Kec. Kebayoran Baru, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/ot67FwgBVbUhRNPLA",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Kebayoran+Baru+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan Bersalin 24 Jam",
         "Laboratorium"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_kby_lama",
       "name": "Puskesmas Kecamatan Kebayoran Lama",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_kebayoran_lama",
-      "address": "Jl. Ciputat Raya No.3B, RT.9/RW.8, Kby. Lama Utara, Kec. Kebayoran Lama, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12240",
+      "address": "Jl. Ciputat Raya No. 2, Kebayoran Lama Utara, Kec. Kebayoran Lama, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/n67cx6xCbJkbtxrE6",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Kebayoran+Lama+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "Imunisasi"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_pesanggrahan",
       "name": "Puskesmas Kecamatan Pesanggrahan",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_pesanggrahan",
-      "address": "Jl. Palem VIII No.1, RT.1/RW.8, Petukangan Utara, Kec. Pesanggrahan, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12260",
+      "address": "Jl. Cenek I No. 1, Pesanggrahan, Kec. Pesanggrahan, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/oMEyRj9TLp2VTm3LA",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Pesanggrahan+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "Farmasi"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_cilandak",
       "name": "Puskesmas Kecamatan Cilandak",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_cilandak",
-      "address": "Jl. Komplek BNI 46 No.57 4, RT.4/RW.5, Cilandak Bar., Kec. Cilandak, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12430",
+      "address": "Jl. Komplek BNI 46 No. 57, Cilandak Barat, Kec. Cilandak, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/gafpDJr8c3qyABkz5",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Cilandak+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "Gizi"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_pasar_minggu",
       "name": "Puskesmas Kecamatan Pasar Minggu",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_pasar_minggu",
-      "address": "Jl. Kebagusan Raya No.4, RT.4/RW.4, Kebagusan, Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12520",
+      "address": "Jl. Kebagusan Raya No. 4, Kebagusan, Kec. Pasar Minggu, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/3HZVRC5Jsk1m3xRM7",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Pasar+Minggu+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "Laboratorium"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_jagakarsa",
       "name": "Puskesmas Kecamatan Jagakarsa",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_jagakarsa",
-      "address": "https://maps.app.goo.gl/3HZVRC5Jsk1m3xRM7",
+      "address": "Jl. Moh. Kahfi I No. 27A, Jagakarsa, Kec. Jagakarsa, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/kG2qTTn39YyDsv7W8",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Jagakarsa+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "Poli Lansia"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_mampang",
       "name": "Puskesmas Kecamatan Mampang Prapatan",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_mampang_prapatan",
-      "address": "Jalan Liliana Blok C24-25, RT.10/RW.11, Pela Mampang, Kec. Mampang Prpt., Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12720",
+      "address": "Jl. Kapten Tendean No. 9, Mampang Prapatan, Kec. Mampang Prapatan, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://share.google/7RihbOBLBMEW6C8Te",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Mampang+Prapatan+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "Kesehatan Jiwa"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_pancoran",
       "name": "Puskesmas Kecamatan Pancoran",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_pancoran",
-      "address": "Jl. Potlot II No.6 1, RT.1/RW.6, Duren Tiga, Kec. Pancoran, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12760",
+      "address": "Jl. Potlot II No. 6, Duren Tiga, Kec. Pancoran, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/Sg5eBmWCFRVqMaS29",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Pancoran+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "TB Paru"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_tebet",
       "name": "Puskesmas Kecamatan Tebet",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_tebet",
-      "address": "Jl. Tebet Barat Raya, RT.11/RW.7, Tebet Bar., Kec. Tebet, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12810",
+      "address": "Jl. Prof. Dr. Soepomo SH No. 54, Tebet Barat, Kec. Tebet, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/Qcg9Njqir8cNTG66A",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Tebet+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "PTM"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_pkm_setiabudi",
       "name": "Puskesmas Kecamatan Setiabudi",
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_setiabudi",
-      "address": "Jl. Halimun Raya No.13 7, RT.8/RW.2, Guntur, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12980",
+      "address": "Jl. Halimun Raya No. 13, Guntur, Kec. Setiabudi, Kota Jakarta Selatan",
       "service_hours": "Senin - Jumat: 07.30 - 16.00 WIB (Layanan 24 Jam tersedia)",
       "phone": "112",
-      "maps_url": "https://maps.app.goo.gl/u2xVNBKoYZy1Y2AF7",
+      "maps_url": "https://maps.google.com/?q=Puskesmas+Kecamatan+Setiabudi+Jakarta+Selatan",
       "services": [
         "Poli Umum",
         "Poli Gigi",
         "KIA & KB",
         "Layanan 24 Jam",
         "Konseling Gizi"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_rsud_pasar_minggu",
@@ -185,7 +225,11 @@
         "Rawat Inap",
         "ICU/NICU",
         "Radiologi & CT-Scan"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_rsud_kby_baru",
@@ -201,7 +245,11 @@
         "Poli Spesialis",
         "Rawat Inap",
         "Laboratorium"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_rsud_kby_lama",
@@ -217,7 +265,11 @@
         "Poli Spesialis",
         "Rawat Inap",
         "Kebidanan"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_rsud_pesanggrahan",
@@ -233,7 +285,11 @@
         "Poli Spesialis",
         "Rawat Inap",
         "Farmasi 24 Jam"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_rsud_mampang",
@@ -249,7 +305,11 @@
         "Poli Spesialis",
         "Rawat Inap",
         "Hemodialisa"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_rsud_tebet",
@@ -265,7 +325,11 @@
         "Poli Spesialis",
         "Rawat Inap",
         "Rehabilitasi Medik"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_rsud_jagakarsa",
@@ -281,7 +345,11 @@
         "Poli Spesialis",
         "Rawat Inap",
         "Poli Anak"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     },
     {
       "facility_id": "fac_rsud_jati_padang",
@@ -297,7 +365,11 @@
         "Poli Spesialis",
         "Rawat Inap",
         "Poli Penyakit Dalam"
-      ]
+      ],
+      "building_image": {
+        "url": "",
+        "alt": ""
+      }
     }
   ]
 }

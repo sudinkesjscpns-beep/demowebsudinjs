@@ -1,0 +1,79 @@
+{
+  "page_title": "Profil Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan",
+  "page_lead": "Unit kerja Dinas Kesehatan Provinsi Daerah Khusus Ibukota Jakarta dalam penyelenggaraan urusan pemerintahan bidang kesehatan di wilayah Kota Administrasi Jakarta Selatan.",
+  "kedudukan": {
+    "heading": "Kedudukan & Peran Strategis",
+    "paragraphs": [
+      "Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan merupakan unit kerja lini Dinas Kesehatan Provinsi DKI Jakarta pada wilayah Kota Administrasi Jakarta Selatan yang mencakup 10 Kecamatan dan 65 Kelurahan.",
+      "Dalam melaksanakan tugasnya, Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan dipimpin oleh seorang Kepala Suku Dinas yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Dinas Kesehatan Provinsi DKI Jakarta serta berkoordinasi secara administratif dengan Walikota Kota Administrasi Jakarta Selatan."
+    ]
+  },
+  "visi": {
+    "badge": "Arah Kebijakan",
+    "heading": "Visi Pelayanan Kesehatan",
+    "description": "Terwujudnya masyarakat Kota Administrasi Jakarta Selatan yang sehat, mandiri, dan berkeadilan melalui pelayanan kesehatan yang bermutu, merata, dan berorientasi pada upaya promotif serta preventif."
+  },
+  "misi": {
+    "badge": "Komitmen Kerja",
+    "heading": "Misi Utama",
+    "items": [
+      "Meningkatkan kualitas dan jangkauan layanan kesehatan primer serta rujukan di seluruh kecamatan dan kelurahan.",
+      "Memperkuat upaya pencegahan dan pengendalian penyakit menular maupun tidak menular berbasis pemberdayaan masyarakat.",
+      "Meningkatkan tata kelola sumber daya kesehatan, sarana prasarana, serta pengawasan mutu fasilitas kesehatan secara akuntabel."
+    ]
+  },
+  "struktur": {
+    "heading": "Struktur Organisasi & Tugas Pokok Fungsi",
+    "subtitle": "Pembagian unit kerja pelaksana teknis dan administratif di lingkungan Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan.",
+    "units": [
+      {
+        "badge": "Kesekretariatan",
+        "name": "Subbagian Tata Usaha",
+        "description": "Melaksanakan pengelolaan kepegawaian, keuangan, ketatausahaan, kerumahtanggaan, perlengkapan, pengelolaan aset, serta dukungan administrasi perkantoran.",
+        "cta_label": "",
+        "cta_url": ""
+      },
+      {
+        "badge": "Promotif & Preventif",
+        "name": "Seksi Kesehatan Masyarakat",
+        "description": "Menyelenggarakan pembinaan kesehatan ibu dan anak, gizi masyarakat, kesehatan usia produktif dan lanjut usia, kesehatan kerja dan olahraga, serta promosi kesehatan.",
+        "cta_label": "",
+        "cta_url": ""
+      },
+      {
+        "badge": "Surveilans & Imunisasi",
+        "name": "Seksi Pencegahan dan Pengendalian Penyakit",
+        "description": "Melaksanakan surveilans epidemiologi, imunisasi, pencegahan penyakit menular langsung maupun bersumber binatang, serta pengendalian penyakit tidak menular dan kesehatan jiwa.",
+        "cta_label": "",
+        "cta_url": ""
+      },
+      {
+        "badge": "Mutu Layanan",
+        "name": "Seksi Pelayanan Kesehatan",
+        "description": "Melaksanakan pembinaan, pengawasan mutu, dan akreditasi fasilitas pelayanan kesehatan primer, rujukan, kegawatdaruratan medik, serta layanan kesehatan tradisional.",
+        "cta_label": "",
+        "cta_url": ""
+      },
+      {
+        "badge": "SDM & Perbekalan",
+        "name": "Seksi Sumber Daya Kesehatan",
+        "description": "Melaksanakan pengelolaan kebutuhan tenaga medis dan kesehatan, pengawasan sediaan farmasi, alat kesehatan, makanan minuman, serta perizinan teknis kesehatan.",
+        "cta_label": "",
+        "cta_url": ""
+      },
+      {
+        "badge": "Jejaring Wilayah",
+        "name": "Puskesmas & RSUD Wilayah",
+        "description": "Melaksanakan pelayanan kesehatan langsung kepada masyarakat di 10 Kecamatan dan 65 Kelurahan di Kota Administrasi Jakarta Selatan.",
+        "cta_label": "Lihat Direktori Fasyankes",
+        "cta_url": "fasyankes.html"
+      }
+    ]
+  },
+  "maklumat": {
+    "heading": "Maklumat Pelayanan Publik",
+    "quote": "\"Dengan ini, kami jajaran Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan menyatakan sanggup menyelenggarakan pelayanan kesehatan sesuai standar pelayanan yang telah ditetapkan, memberikan informasi secara transparan, serta siap menerima evaluasi dan perbaikan apabila tidak menepati janji pelayanan ini.\"",
+    "cta_label": "Sampaikan Masukan atau Pengaduan",
+    "cta_url": "kontak.html"
+  }
+}

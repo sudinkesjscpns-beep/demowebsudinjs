@@ -11,6 +11,10 @@ export const ContentRepository = {
     return fetchJsonWithRetry("data/announcements.json");
   },
 
+  getProfile() {
+    return fetchJsonWithRetry("data/profile.json");
+  },
+
   getCategories() {
     return fetchJsonWithRetry("data/categories.json");
   },

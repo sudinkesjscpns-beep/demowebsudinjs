@@ -1,5 +1,6 @@
 import { SanitizerService } from "../services/sanitizer_service.js";
 import { NewsUI } from "./news_ui.js";
+import { HomeUI } from "./home_ui.js";
 
 export const FacilityUI = {
   populateFilters(typeSelect, districtSelect, facilityTypes, districts) {
@@ -88,12 +89,38 @@ export const FacilityUI = {
           "https://maps.google.com/"
         );
 
+        const rawBuildingUrl =
+          fac.building_image && typeof fac.building_image.url === "string"
+            ? fac.building_image.url.trim()
+            : "";
+        const sanitizedBuildingUrl = rawBuildingUrl
+          ? SanitizerService.sanitizeUrl(rawBuildingUrl, "")
+          : "";
+        const buildingAlt = SanitizerService.escapeHtml(
+          (fac.building_image && fac.building_image.alt) || `Gedung ${fac.name}`
+        );
+
+        const mediaHtml = sanitizedBuildingUrl
+          ? `
+            <div class="card-media">
+              <img
+                src="${sanitizedBuildingUrl}"
+                alt="${buildingAlt}"
+                loading="lazy"
+                decoding="async"
+                data-fallback-label="${name}"
+              />
+            </div>
+          `
+          : "";
+
         const servicesHtml = fac.services
           .map((srv) => `<span class="tag">${SanitizerService.escapeHtml(srv)}</span>`)
           .join(" ");
 
         return `
           <article class="card">
+            ${mediaHtml}
             <div class="card-body">
               <div class="card-meta">
                 <span class="tag">${typeName}</span>
@@ -128,6 +155,7 @@ export const FacilityUI = {
       .join("");
 
     container.innerHTML = `<div class="grid-cards">${cardsHtml}</div>`;
+    HomeUI.attachImageFallbacks(container);
     NewsUI.renderPagination(paginationContainer, result, callbacks && callbacks.onPageChange);
   },
 
