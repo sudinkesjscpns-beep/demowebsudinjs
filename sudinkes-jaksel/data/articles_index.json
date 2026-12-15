@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-11T08:00:00+07:00",
+  "articles": [
+    {
+      "article_id": "art_20261210_01",
+      "slug": "psn-3m-plus-kebayoran-baru",
+      "title": "Gerebek Pemberantasan Sarang Nyamuk (PSN) 3M Plus di Kebayoran Baru",
+      "category_id": "cat_kegiatan",
+      "district_id": "dist_kebayoran_baru",
+      "summary": "Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan bersama kader Jumantik melaksanakan pemantauan jentik berkala guna menekan angka kasus DBD.",
+      "cover_image": {
+        "url": "assets/media/uploads/psn-kebayoran-baru.webp",
+        "alt": "Petugas Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan memeriksa penampungan air warga bersama kader Jumantik"
+      },
+      "author_unit": "Seksi Pencegahan dan Pengendalian Penyakit (P2P)",
+      "published_at": "2026-12-10T08:30:00+07:00"
+    },
+    {
+      "article_id": "art_20261208_02",
+      "slug": "skrining-ptm-terpadu-tebet",
+      "title": "Layanan Deteksi Dini Penyakit Tidak Menular (PTM) di Kecamatan Tebet",
+      "category_id": "cat_kegiatan",
+      "district_id": "dist_tebet",
+      "summary": "Pemeriksaan tekanan darah, gula darah sewaktu, dan konsultasi gizi gratis bagi warga usia produktif dan lansia.",
+      "cover_image": {
+        "url": "assets/media/uploads/skrining-ptm-tebet.webp",
+        "alt": "Tenaga kesehatan Puskesmas Tebet melakukan pemeriksaan tekanan darah kepada warga"
+      },
+      "author_unit": "Seksi Kesehatan Masyarakat",
+      "published_at": "2026-12-08T10:15:00+07:00"
+    },
+    {
+      "article_id": "art_20261205_03",
+      "slug": "panduan-cegah-stunting-1000-hpk",
+      "title": "Panduan Gizi Seimbang pada 1.000 Hari Pertama Kehidupan untuk Cegah Stunting",
+      "category_id": "cat_edukasi",
+      "district_id": "dist_pasar_minggu",
+      "summary": "Mengenal pentingnya pemenuhan protein hewani, pemantauan tumbuh kembang di Posyandu, serta imunisasi dasar lengkap.",
+      "cover_image": {
+        "url": "assets/media/uploads/edukasi-gizi-anak.webp",
+        "alt": "Ilustrasi isi piringku kaya protein hewani untuk balita dan ibu hamil"
+      },
+      "author_unit": "Seksi Kesehatan Masyarakat",
+      "published_at": "2026-12-05T09:00:00+07:00"
+    }
+  ]
+}

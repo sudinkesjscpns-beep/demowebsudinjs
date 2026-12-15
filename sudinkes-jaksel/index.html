@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portal resmi informasi kesehatan, berita kegiatan, edukasi masyarakat, dan direktori Puskesmas Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan."
+  />
+  <title>Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan</title>
+  <link rel="icon" type="image/png" href="assets/media/logo-dinkes-dki.png" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layouts.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <div id="offline-banner" class="offline-banner" role="alert" hidden>
+    Koneksi internet terputus. Beberapa data terbaru mungkin tidak dapat dimuat.
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a
+        href="index.html"
+        class="brand"
+        aria-label="Beranda Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan"
+      >
+        <img
+          src="assets/media/logo-dinkes-dki.png"
+          alt="Logo Dinas Kesehatan Provinsi DKI Jakarta"
+          class="brand-logo"
+          width="561"
+          height="472"
+          decoding="async"
+        />
+        <span>
+          <span class="brand-title">Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan</span>
+          <span class="brand-subtitle">Pemerintah Provinsi DKI Jakarta</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Buka menu navigasi"
+      >
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" aria-current="page">Beranda</a></li>
+          <li><a href="profil.html" class="nav-link">Profil Instansi</a></li>
+          <li><a href="fasyankes.html" class="nav-link">Direktori Fasyankes</a></li>
+          <li><a href="berita.html" class="nav-link">Berita &amp; Edukasi</a></li>
+          <li><a href="kontak.html" class="nav-link">Kontak &amp; Pengaduan</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <span class="hero-badge">Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan</span>
+        <h1 id="hero-heading">Mewujudkan Masyarakat Jakarta Selatan yang Sehat, Mandiri, dan Tangguh</h1>
+        <p class="hero-lead">
+          Pusat informasi kegiatan pelayanan kesehatan, edukasi pencegahan penyakit, serta direktori Puskesmas dan RSUD di wilayah Kota Administrasi Jakarta Selatan.
+        </p>
+        <div class="hero-actions">
+          <a href="fasyankes.html" class="btn btn-primary">Cari Puskesmas &amp; RSUD</a>
+          <a href="tel:112" class="btn btn-emergency">Layanan Darurat 112 / 119</a>
+          <a href="berita.html?kategori=cat_edukasi" class="btn btn-outline">Pojok Edukasi</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container" id="announcement-container"></div>
+
+    <section class="section" aria-labelledby="stats-heading">
+      <div class="container">
+        <h2 id="stats-heading" class="sr-only">Cakupan Wilayah Kerja</h2>
+        <div class="grid-stats">
+          <div class="stat-card">
+            <span class="stat-value">10</span>
+            <span class="stat-label">Kecamatan Wilayah Kerja</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">65</span>
+            <span class="stat-label">Kelurahan Terlayani</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">10</span>
+            <span class="stat-label">Puskesmas Kecamatan</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">24 Jam</span>
+            <span class="stat-label">Layanan Kegawatdaruratan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="news-heading">Berita Kegiatan &amp; Edukasi Terbaru</h2>
+            <p class="card-summary">Dokumentasi kegiatan lapangan, sosialisasi program kesehatan, dan informasi publik.</p>
+          </div>
+          <a href="berita.html" class="btn btn-outline">Lihat Semua Berita</a>
+        </div>
+        <div id="news-container"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="instagram-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="instagram-heading">Galeri Instagram Resmi</h2>
+            <p class="card-summary">Infografis harian dan pembaruan informasi langsung dari akun resmi Instagram Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan.</p>
+          </div>
+          <a
+            href="https://www.instagram.com/sudinkes.jaksel/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            Ikuti @sudinkes.jaksel
+          </a>
+        </div>
+        <div id="instagram-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="mobile-bottom-bar" aria-label="Akses Cepat Seluler">
+    <a href="index.html" class="mobile-bar-item" aria-current="page">Beranda</a>
+    <a href="fasyankes.html" class="mobile-bar-item">Fasyankes</a>
+    <a href="berita.html" class="mobile-bar-item">Berita</a>
+    <a href="tel:112" class="mobile-bar-item mobile-bar-item--emergency">Darurat 112</a>
+  </nav>
+
+  <div id="toast-notification" class="toast-notification" role="status" aria-live="polite" hidden></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan</h2>
+          <p>
+            Jl. Radio I No.8, RT.3/RW.4, Kramat Pela, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12130
+          </p>
+        </div>
+        <div>
+          <h3>Tautan Layanan</h3>
+          <ul class="footer-links">
+            <li><a href="profil.html">Profil &amp; Struktur Organisasi</a></li>
+            <li><a href="fasyankes.html">Direktori Puskesmas &amp; RSUD</a></li>
+            <li><a href="berita.html">Arsip Berita &amp; Pojok Edukasi</a></li>
+            <li><a href="admin/index.html">Portal Pengelola Konten (Admin)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kanal Pengaduan Resmi</h3>
+          <ul class="footer-links">
+            <li><a href="tel:112">Panggilan Darurat Jakarta Siaga: 112</a></li>
+            <li><a href="tel:119">Ambulans Gawat Darurat Dinkes: 119</a></li>
+            <li><a href="https://jaki.jakarta.go.id/" target="_blank" rel="noopener noreferrer">Aplikasi JAKI (Cepat Respon Masyarakat)</a></li>
+            <li><a href="https://www.lapor.go.id/" target="_blank" rel="noopener noreferrer">SP4N-LAPOR! Nasional</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Suku Dinas Kesehatan Kota Administrasi Jakarta Selatan. Hak Cipta Dilindungi Undang-Undang.
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
