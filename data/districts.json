@@ -1,0 +1,44 @@
+{
+  "districts": [
+    {
+      "district_id": "dist_kebayoran_baru",
+      "name": "Kebayoran Baru"
+    },
+    {
+      "district_id": "dist_kebayoran_lama",
+      "name": "Kebayoran Lama"
+    },
+    {
+      "district_id": "dist_pesanggrahan",
+      "name": "Pesanggrahan"
+    },
+    {
+      "district_id": "dist_cilandak",
+      "name": "Cilandak"
+    },
+    {
+      "district_id": "dist_pasar_minggu",
+      "name": "Pasar Minggu"
+    },
+    {
+      "district_id": "dist_jagakarsa",
+      "name": "Jagakarsa"
+    },
+    {
+      "district_id": "dist_mampang_prapatan",
+      "name": "Mampang Prapatan"
+    },
+    {
+      "district_id": "dist_pancoran",
+      "name": "Pancoran"
+    },
+    {
+      "district_id": "dist_tebet",
+      "name": "Tebet"
+    },
+    {
+      "district_id": "dist_setiabudi",
+      "name": "Setiabudi"
+    }
+  ]
+}
