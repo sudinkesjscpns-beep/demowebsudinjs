@@ -2,7 +2,7 @@ backend:
   name: github
   repo: sudinkesjscpns-beep/demowebsudinjs
   branch: main
-  base_url: https://sveltia-cms-auth.sudinkesjscpns.workers.dev/callback
+  base_url: https://sveltia-cms-auth.sudinkesjscpns.workers.dev
 
 locale: "id"
 media_folder: "assets/media/uploads"
