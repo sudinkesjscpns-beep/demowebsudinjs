@@ -3,6 +3,10 @@
     {
       "facility_id": "fac_pkm_kby_baru",
       "name": "Puskesmas Kecamatan Kebayoran Baru",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Kebayoran Baru.jpeg",
+        "alt": "Foto Gedung Puskesmas Kebayoran Baru"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_kebayoran_baru",
       "address": "Jl. Iskandarsyah Raya No. 105, Melawai, Kec. Kebayoran Baru, Kota Jakarta Selatan",
@@ -15,15 +19,15 @@
         "KIA & KB",
         "Layanan Bersalin 24 Jam",
         "Laboratorium"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_kby_lama",
       "name": "Puskesmas Kecamatan Kebayoran Lama",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Kebayoran Lama.jpeg",
+        "alt": "Foto Gedung Puskesmas Kebayoran Lama"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_kebayoran_lama",
       "address": "Jl. Ciputat Raya No. 2, Kebayoran Lama Utara, Kec. Kebayoran Lama, Kota Jakarta Selatan",
@@ -36,15 +40,15 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "Imunisasi"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_pesanggrahan",
       "name": "Puskesmas Kecamatan Pesanggrahan",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Pesanggrahan.jpeg",
+        "alt": "Foto Gedung Puskesmas Pesanggrahan"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_pesanggrahan",
       "address": "Jl. Cenek I No. 1, Pesanggrahan, Kec. Pesanggrahan, Kota Jakarta Selatan",
@@ -57,15 +61,15 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "Farmasi"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_cilandak",
       "name": "Puskesmas Kecamatan Cilandak",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Cilandak.jpg",
+        "alt": "Foto Gedung Puskesmas Cilandak"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_cilandak",
       "address": "Jl. Komplek BNI 46 No. 57, Cilandak Barat, Kec. Cilandak, Kota Jakarta Selatan",
@@ -78,15 +82,15 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "Gizi"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_pasar_minggu",
       "name": "Puskesmas Kecamatan Pasar Minggu",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Pasar Minggu.png",
+        "alt": "Foto Gedung Puskesmas Pasar Minggu"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_pasar_minggu",
       "address": "Jl. Kebagusan Raya No. 4, Kebagusan, Kec. Pasar Minggu, Kota Jakarta Selatan",
@@ -99,15 +103,15 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "Laboratorium"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_jagakarsa",
       "name": "Puskesmas Kecamatan Jagakarsa",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Jagakarsa.jpeg",
+        "alt": "Foto Gedung Puskesmas Jagakarsa"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_jagakarsa",
       "address": "Jl. Moh. Kahfi I No. 27A, Jagakarsa, Kec. Jagakarsa, Kota Jakarta Selatan",
@@ -120,15 +124,15 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "Poli Lansia"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_mampang",
       "name": "Puskesmas Kecamatan Mampang Prapatan",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Mampang.jpeg",
+        "alt": "Foto Gedung Puskesmas Mampang Prapatan"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_mampang_prapatan",
       "address": "Jl. Kapten Tendean No. 9, Mampang Prapatan, Kec. Mampang Prapatan, Kota Jakarta Selatan",
@@ -141,15 +145,15 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "Kesehatan Jiwa"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_pancoran",
       "name": "Puskesmas Kecamatan Pancoran",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Pancoran.jpeg",
+        "alt": "Foto Gedung Puskesmas Pancoran"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_pancoran",
       "address": "Jl. Potlot II No. 6, Duren Tiga, Kec. Pancoran, Kota Jakarta Selatan",
@@ -162,15 +166,15 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "TB Paru"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_tebet",
       "name": "Puskesmas Kecamatan Tebet",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Tebet.jpeg",
+        "alt": "Foto Gedung Puskesmas Tebet"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_tebet",
       "address": "Jl. Prof. Dr. Soepomo SH No. 54, Tebet Barat, Kec. Tebet, Kota Jakarta Selatan",
@@ -183,15 +187,15 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "PTM"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_pkm_setiabudi",
       "name": "Puskesmas Kecamatan Setiabudi",
+      "building_image": {
+        "url": "/assets/media/uploads/Puskesmas Setiabudi.jpeg",
+        "alt": "Foto Gedung Puskesmas Setiabudi"
+      },
       "facility_type_id": "type_puskesmas_kec",
       "district_id": "dist_setiabudi",
       "address": "Jl. Halimun Raya No. 13, Guntur, Kec. Setiabudi, Kota Jakarta Selatan",
@@ -204,172 +208,168 @@
         "KIA & KB",
         "Layanan 24 Jam",
         "Konseling Gizi"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_rsud_pasar_minggu",
       "name": "RSUD Pasar Minggu",
+      "building_image": {
+        "url": "/assets/media/uploads/RSUD Pasar Minggu.jpg",
+        "alt": "Foto Gedung RSUD Pasar Minggu"
+      },
       "facility_type_id": "type_rsud",
       "district_id": "dist_pasar_minggu",
-      "address": "Jl. TB Simatupang No. 1, Ragunan, Kec. Pasar Minggu, Kota Jakarta Selatan",
+      "address": "Jl. TB Simatupang No.1, RT.9/RW.4, Ragunan, Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12550",
       "service_hours": "IGD & Rawat Inap: 24 Jam",
       "phone": "119",
-      "maps_url": "https://maps.google.com/?q=RSUD+Pasar+Minggu+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/MA39Khnkbva61LfJA",
       "services": [
         "IGD 24 Jam",
         "Poli Spesialis",
         "Rawat Inap",
         "ICU/NICU",
         "Radiologi & CT-Scan"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_rsud_kby_baru",
       "name": "RSUD Kebayoran Baru",
+      "building_image": {
+        "url": "/assets/media/uploads/RSUD Kebayoran Baru.jpg",
+        "alt": "Foto Gedung RSUD Kebayoran Baru"
+      },
       "facility_type_id": "type_rsud",
       "district_id": "dist_kebayoran_baru",
-      "address": "Jl. KH. Ahmad Dahlan No. 20, Kramat Pela, Kec. Kebayoran Baru, Kota Jakarta Selatan",
+      "address": "Jl. Abdul Majid Raya No.28, RT.2/RW.5, Cipete Utara, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12150",
       "service_hours": "IGD & Rawat Inap: 24 Jam",
       "phone": "119",
-      "maps_url": "https://maps.google.com/?q=RSUD+Kebayoran+Baru+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/4QtvLkABgMdaC8Rx6",
       "services": [
         "IGD 24 Jam",
         "Poli Spesialis",
         "Rawat Inap",
         "Laboratorium"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_rsud_kby_lama",
       "name": "RSUD Kebayoran Lama",
+      "building_image": {
+        "url": "/assets/media/uploads/RSUD Kebayoran Lama.jpeg",
+        "alt": "Foto Gedung RSUD Kebayoran Lama"
+      },
       "facility_type_id": "type_rsud",
       "district_id": "dist_kebayoran_lama",
-      "address": "Jl. Jatayu No. 12, Kebayoran Lama Selatan, Kec. Kebayoran Lama, Kota Jakarta Selatan",
+      "address": "Jl. Puskesmas, RT.1/RW.12, Kby. Lama Sel., Kec. Kebayoran Lama, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12240",
       "service_hours": "IGD & Rawat Inap: 24 Jam",
       "phone": "119",
-      "maps_url": "https://maps.google.com/?q=RSUD+Kebayoran+Lama+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/vun39Sa1qoMa6emy7",
       "services": [
         "IGD 24 Jam",
         "Poli Spesialis",
         "Rawat Inap",
         "Kebidanan"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_rsud_pesanggrahan",
       "name": "RSUD Pesanggrahan",
+      "building_image": {
+        "url": "/assets/media/uploads/RSUD Pesanggrahan.jpg",
+        "alt": "Foto Gedung RSUD Pesanggrahan"
+      },
       "facility_type_id": "type_rsud",
       "district_id": "dist_pesanggrahan",
-      "address": "Jl. Cenek I No. 1, Pesanggrahan, Kec. Pesanggrahan, Kota Jakarta Selatan",
+      "address": "Jl. Cenek No.1, RT.5/RW.3, Pesanggrahan, Kec. Pesanggrahan, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12320",
       "service_hours": "IGD & Rawat Inap: 24 Jam",
       "phone": "119",
-      "maps_url": "https://maps.google.com/?q=RSUD+Pesanggrahan+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/1TyGuUyKQnn9v3gm6",
       "services": [
         "IGD 24 Jam",
         "Poli Spesialis",
         "Rawat Inap",
         "Farmasi 24 Jam"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_rsud_mampang",
       "name": "RSUD Mampang Prapatan",
+      "building_image": {
+        "url": "/assets/media/uploads/RSUD Mampang Prapatan.jpg",
+        "alt": "Foto Gedung RSUD Mampang Prapatan"
+      },
       "facility_type_id": "type_rsud",
       "district_id": "dist_mampang_prapatan",
-      "address": "Jl. Kapten Tendean No. 9, Mampang Prapatan, Kec. Mampang Prapatan, Kota Jakarta Selatan",
+      "address": "Jl. Kapten Tendean No.9, RT.1/RW.5, Mampang Prpt., Kec. Mampang Prpt., Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12710",
       "service_hours": "IGD & Rawat Inap: 24 Jam",
       "phone": "119",
-      "maps_url": "https://maps.google.com/?q=RSUD+Mampang+Prapatan+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/MsTovQCp3u8JDr4F8",
       "services": [
         "IGD 24 Jam",
         "Poli Spesialis",
         "Rawat Inap",
         "Hemodialisa"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_rsud_tebet",
       "name": "RSUD Tebet",
+      "building_image": {
+        "url": "/assets/media/uploads/RSUD Tebet.jpg",
+        "alt": "Foto Gedung RSUD Tebet"
+      },
       "facility_type_id": "type_rsud",
       "district_id": "dist_tebet",
-      "address": "Jl. Prof. Dr. Soepomo SH No. 54, Tebet Barat, Kec. Tebet, Kota Jakarta Selatan",
+      "address": "Jl. Prof. DR. Soepomo SH No.54, RT.13/RW.2, Tebet Bar., Kec. Tebet, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12810",
       "service_hours": "IGD & Rawat Inap: 24 Jam",
       "phone": "119",
-      "maps_url": "https://maps.google.com/?q=RSUD+Tebet+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/yJAErYvjoeCfEycn7",
       "services": [
         "IGD 24 Jam",
         "Poli Spesialis",
         "Rawat Inap",
         "Rehabilitasi Medik"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_rsud_jagakarsa",
       "name": "RSUD Jagakarsa",
+      "building_image": {
+        "url": "/assets/media/uploads/RSUD Jagakarsa.jpeg",
+        "alt": "Foto Gedung RSUD Jagakarsa"
+      },
       "facility_type_id": "type_rsud",
       "district_id": "dist_jagakarsa",
-      "address": "Jl. Moh. Kahfi I No. 27A, Jagakarsa, Kec. Jagakarsa, Kota Jakarta Selatan",
+      "address": "Jl. Moh. Kahfi 1 No.27 A, RT.1/RW.6, Jagakarsa, Kec. Jagakarsa, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12630",
       "service_hours": "IGD & Rawat Inap: 24 Jam",
       "phone": "119",
-      "maps_url": "https://maps.google.com/?q=RSUD+Jagakarsa+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/HPKtkapV2MAonP2d9",
       "services": [
         "IGD 24 Jam",
         "Poli Spesialis",
         "Rawat Inap",
         "Poli Anak"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     },
     {
       "facility_id": "fac_rsud_jati_padang",
       "name": "RSUD Jati Padang",
+      "building_image": {
+        "url": "/assets/media/uploads/RSUD Jati Padang.jpeg",
+        "alt": "Foto Gedung RSUD Jati Padang"
+      },
       "facility_type_id": "type_rsud",
       "district_id": "dist_pasar_minggu",
-      "address": "Jl. Raya Ragunan No. 16, Jati Padang, Kec. Pasar Minggu, Kota Jakarta Selatan",
+      "address": "Jl. Raya Ragunan No.16, RT.10/RW.11, Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12740",
       "service_hours": "IGD & Rawat Inap: 24 Jam",
       "phone": "119",
-      "maps_url": "https://maps.google.com/?q=RSUD+Jati+Padang+Jakarta+Selatan",
+      "maps_url": "https://maps.app.goo.gl/3MpWHFP5J8RUUDSB9",
       "services": [
         "IGD 24 Jam",
         "Poli Spesialis",
         "Rawat Inap",
         "Poli Penyakit Dalam"
-      ],
-      "building_image": {
-        "url": "",
-        "alt": ""
-      }
+      ]
     }
   ]
 }
